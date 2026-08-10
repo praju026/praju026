@@ -1,127 +1,72 @@
-# 👋 Hi, I'm Prajwal
+<!-- Header -->
+<h1 align="center">Hi there, I'm Prajwal P 👋</h1>
+<h3 align="center">Backend Developer (Java | Spring Boot) 🚀</h3>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=praju026&label=Profile%20views&color=0e75b6&style=flat" alt="praju026" />
+</p>
 
-💻 Backend Developer (Java | Spring Boot)
-🚀 Building real-world REST APIs and scalable backend systems
-⚽ Football enthusiast | 🎮 Gamer
+<!-- Typing effect -->
+<p align="center">
+  <a href="https://github.com/praju026">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Java+Backend+Developer;Building+scalable+APIs;Spring+Boot+Enthusiast;Football+Fan+%E2%9A%BD+%7C+Gamer+%F0%9F%8E%AE" alt="Typing SVG" />
+  </a>
+</p>
 
 ---
 
 ## 🧠 About Me
 
-* 🎓 Engineering graduate focused on **Java backend development**
-* 🔧 Hands-on experience building real-world projects using **Spring Boot & JPA**
-* 📈 Learning through **projects, debugging, and daily commits**
-* 🎯 Actively preparing for **Software Developer roles**
+- 🎓 Engineering graduate focused on **Java backend development**
+- 🔧 Hands-on experience building real-world projects using **Spring Boot & JPA**
+- 📈 Learning through **projects, debugging, and daily commits**
+- 🎯 Actively preparing for **Software Developer roles**
+- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/) *(add your link here)*
+- ⚡ Fun fact: I'm a huge football enthusiast and gamer!
 
 ---
 
 ## 🛠 Tech Stack
 
-### 💻 Languages
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,git,github,postman,maven,idea&perline=10" />
+  </a>
+</p>
 
-* Java
-* SQL
-
-### ⚙️ Backend
-
-* Spring Boot
-* Spring MVC
-* Spring Data JPA
-* Hibernate
-* Spring Security *(learning)*
-
-### 🗄️ Database
-
-* MySQL
-
-### 🧰 Tools
-
-* Git & GitHub
-* Postman
-* Maven
-* STS / IntelliJ
+**Details:**
+- **Languages:** Java, SQL
+- **Backend:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security *(learning)*
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Postman, Maven, STS / IntelliJ IDEA
 
 ---
 
 ## 🚀 Projects
 
-### ⚽ FootiFy — Football Club Management System *(Flagship Project)*
-
+### ⚽ [FootiFy — Football Club Management System](https://github.com/praju026/footify) *(Flagship Project)*
 Backend system to manage football clubs, players, trophies, and transfers.
+- **Key Features:** REST APIs for Clubs, Players, Trophies, Transfers; Player transfer system with club updates; DTO layer to prevent infinite JSON recursion; Global exception handling & validation; Clean layered architecture (Controller → Service → Repository).
+- **Tech Stack:** Spring Boot • JPA • Hibernate • MySQL
 
-**Key Features:**
-
-* REST APIs for Clubs, Players, Trophies, Transfers
-* Player transfer system with club updates
-* DTO layer to prevent infinite JSON recursion
-* Global exception handling & validation
-* Clean layered architecture (Controller → Service → Repository)
-
-**Tech Stack:**
-Spring Boot • JPA • Hibernate • MySQL
-
-🔗 https://github.com/praju026/footify
-
----
-
-### 💰 Expense Tracker
-
+### 💰 [Expense Tracker](https://github.com/praju026/Expense-Tracker)
 Backend application for tracking income and expenses.
-
-**Key Features:**
-
-* CRUD operations for transactions
-* Category-based expense tracking
-* REST API design with database integration
-
-**Tech Stack:**
-Spring Boot • JPA • MySQL
-
-🔗 https://github.com/praju026/Expense-Tracker
-
----
-
-### 🗄 Student-Course-Management-System
-
-Practice project focused on ORM and entity relationships.
-
-**Key Features:**
-
-* One-to-One and One-to-Many mappings
-* CRUD operations using Hibernate
-* Understanding entity lifecycle and mapping
-
-**Tech Stack:**
-Hibernate • MySQL
-
-🔗 https://github.com/praju026/Student-Course-Management-System
-
----
-
-## 📈 Current Focus
-
-* 🔐 Implementing **Spring Security (JWT Authentication)**
-* 📊 Adding **Pagination & Search APIs**
-* 🧱 Writing cleaner, production-level backend code
-* 🧠 Strengthening **Core Java + OOP concepts**
+- **Key Features:** CRUD operations for transactions, category-based expense tracking, REST API design with database integration.
+- **Tech Stack:** Spring Boot • JPA • MySQL
 
 ---
 
 ## 📊 GitHub Stats
 
-![Prajwal's GitHub stats](https://github-readme-stats.vercel.app/api?username=praju026\&show_icons=true\&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=praju026&show_icons=true&theme=radical" alt="praju026's GitHub stats" height="192px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=praju026&layout=compact&theme=radical" alt="praju026's Top Languages" height="192px"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=praju026&theme=radical" alt="praju026's GitHub Streak" />
+</p>
 
 ---
-
-## 💡 Developer Mindset
-
-> "Consistency beats intensity. Small improvements every day build real skills."
-
----
-
-## 📫 Connect With Me
-
-* GitHub: https://github.com/praju026
-* LinkedIn: https://www.linkedin.com/in/prajwal-p-2b1304299/
-
----
+<p align="center">
+  <i>Let's connect and build something awesome!</i>
+</p>
