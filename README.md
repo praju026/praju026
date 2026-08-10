@@ -20,7 +20,7 @@
 - 🔧 Hands-on experience building real-world projects using **Spring Boot & JPA**
 - 📈 Learning through **projects, debugging, and daily commits**
 - 🎯 Actively preparing for **Software Developer roles**
-- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/) *(add your link here)*
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/prajwal-p-2b1304299/)
 - ⚡ Fun fact: I'm a huge football enthusiast and gamer!
 
 ---
