@@ -58,8 +58,8 @@ Backend application for tracking income and expenses.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=praju026&show_icons=true&theme=radical" alt="praju026's GitHub stats" height="192px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=praju026&layout=compact&theme=radical" alt="praju026's Top Languages" height="192px"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=praju026&show_icons=true&theme=radical" alt="praju026's GitHub stats" height="192px"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=praju026&layout=compact&theme=radical" alt="praju026's Top Languages" height="192px"/>
 </p>
 
 <p align="center">
